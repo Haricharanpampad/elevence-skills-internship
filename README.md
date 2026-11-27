@@ -118,10 +118,6 @@ model.summary()
 
 ```
 
-## Results & Performance
-
-*\[Optional: Summarize your model's validation accuracy, loss, or key takeaways from the internship tasks here.\]*
-
 ## License
 
 This project is open-source and available under the [MIT License](LICENSE).
